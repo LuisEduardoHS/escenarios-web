@@ -1,439 +1,223 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For My Pawty</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e4f5fa">
+    <meta name="description" content="En For My Pawty, un beagle cumpleañero sale a explorar el barrio y a recuperar sus recuerdos perdidos.">
+    <title>For My Pawty | Una aventura a cuatro patas</title>
+    <link rel="icon" href="assets/images/logo-color.webp" type="image/webp">
     <link rel="stylesheet" href="css/themes.css">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
 </head>
-
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <!-- ═══════════════════════════════════════
-         HEADER / NAV
-    ═══════════════════════════════════════ -->
-    <header id="main-header">
-        <nav class="nav-container container">
-            <a href="#inicio" class="logo">FM<span>Pawty</span></a>
-
-            <button class="menu-toggle" aria-label="Abrir menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+    <header class="site-header">
+        <nav class="nav wrap" aria-label="Navegación principal">
+            <a class="wordmark official" href="#inicio" aria-label="For My Pawty, inicio"><img src="assets/images/logo-color.webp" alt=""></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>
+                <i class="fa-solid fa-bars" aria-hidden="true"></i> Menú
             </button>
-
-            <ul class="nav-menu">
-                <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                <li><a href="#historia" class="nav-link">Historia</a></li>
-                <li><a href="#caracteristicas" class="nav-link">Características</a></li>
-                <li><a href="#mapa" class="nav-link">Mapa</a></li>
-                <li><a href="#galeria" class="nav-link">Galería</a></li>
-                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#caracteristicas">Cómo se juega</a></li>
+                <li><a href="#mapa">El barrio</a></li>
+                <li><a href="#galeria">Álbum</a></li>
+                <li class="nav-contact"><a href="#contacto">Sigue el juego</a></li>
             </ul>
-
-            <a href="#" class="btn btn-primary btn-nav">Jugar Ahora</a>
+            <a class="button button--nav" href="#contacto">Sigue el juego</a>
         </nav>
     </header>
 
-    <main>
-
-        <!-- ═══════════════════════════════════════
-             SECCIÓN 1: HERO / INICIO
-        ═══════════════════════════════════════ -->
-        <section id="inicio" class="hero">
-            <div class="hero-bg-grid"></div>
-            <div class="hero-glow"></div>
-
-            <div class="hero-content container">
-                <div class="hero-text">
-                    <span class="hero-tag">— Subtítulo del juego —</span>
-                    <h1 class="hero-title">For My <span>Pawty</span></h1>
-                    <p class="hero-desc">
-                        For my Pawty sigue la aventura de Luke, un Beagle
-                        que vive junto a su mejor amigo y dueño Mike, el
-                        cual se ve en la necesidad de adentrarse en una
-                        búsqueda para recuperar algunos objetos importantes
-                        que han sido hurtados. Mientras recorre lugares llenos
-                        de recuerdos compartidos, Luke deberá superar distintos
-                        obstáculos para regresar a casa y continuar celebrando
-                        su día especial junto a Mike.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#" class="btn btn-primary">Jugar Ahora</a>
-                        <a href="#historia" class="btn btn-outline">Conocer Más</a>
-                    </div>
-                    <div class="hero-platforms">
-                        <span>Disponible en:</span>
-                        <ul>
-                            <li>PC</li>
-                            <li>Consola</li>
-                            <li>Mobile</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="hero-visual">
-                    <div class="hero-placeholder">
-                        <img src="assets/images/nuevo_logo.png" alt="Logo FMP" width="450">
-                    </div>
-                </div>
-            </div>
-
-            <div class="hero-scroll-hint">
-                <span>Scroll</span>
-                <div class="scroll-line"></div>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════
-             SECCIÓN 2: HISTORIA
-        ═══════════════════════════════════════ -->
-        <section id="historia" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Narrativa</span>
-                    <h2 class="section-title">La Historia</h2>
-                </div>
-
-                <div class="historia-grid">
-                    <div class="historia-visual">
-                        <div class="placeholder-box tall">
-                            <img src="assets/images/NEWm_luke.png" alt="Conoce a Luke" width="450">
-                        </div>
-                        <div class="historia-badge">
-                            <strong>Año de lanzamiento</strong>
-                            <span>2026</span>
-                        </div>
-                    </div>
-
-                    <div class="historia-text">
-                        <p class="historia-lead">Es el cumpleaños de Luke, un perrito Beagle que vive en compañía de su dueño llamado Mike, el cual ha hecho algunos preparativos para festejar a su mejor amigo y mascota en su día especial: una búsqueda del tesoro con objetos importantes para ambos que han obtenido a través de sus años juntos.
-</p>
-                        <p>Todos sus preparativos iban de maravilla, sin embargo, surgió un contratiempo: algunos de los objetos fueron hurtados.
-</p>
-                        <p>Ahora, la misión de Luke será recuperar los objetos que han sido tomados, mientras que recorre los lugares donde tiene recuerdos junto a su dueño y así poder seguir celebrando su gran día en compañía de Mike; pero en el camino tendrá que enfrentarse a diversas adversidades que complicarán su regreso a casa.
-</p>
-
-                        <div class="historia-stats">
-                            <div class="stat">
-                                <strong>00+</strong>
-                                <span>Horas de contenido</span>
-                            </div>
-                            <div class="stat">
-                                <strong>00+</strong>
-                                <span>Escenarios únicos</span>
-                            </div>
-                            <div class="stat">
-                                <strong>00+</strong>
-                                <span>Personajes</span>
-                            </div>
-                        </div>
-
-                        <a href="#" class="btn btn-primary">Leer Más</a>
+    <main id="contenido">
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <img class="hero-scene" src="assets/images/Luke_unreal.jpg" fetchpriority="high" alt="Luke descansa con su pelota entre las hojas del parque.">
+            <div class="hero-inner wrap">
+                <div class="hero-copy">
+                    <p class="eyebrow">Una aventura a cuatro patas</p>
+                    <h1 class="hero-title" id="hero-title"><img src="assets/images/logo-portada.webp" alt="For My Pawty"></h1>
+                    <p class="hero-lead">Es el cumpleaños de Luke. Sus tesoros desaparecieron y toca seguirles el rastro.</p>
+                    <div class="hero-actions">
+                        <a class="button button--dark" href="assets/videos/Luke_fuerte.mp4" data-media="video" data-title="Luke en acción">
+                            <i class="fa-solid fa-play" aria-hidden="true"></i> Ver a Luke en acción
+                        </a>
+                        <a class="button button--outline" href="#historia">Conoce a Luke</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ═══════════════════════════════════════
-             SECCIÓN 3: CARACTERÍSTICAS
-        ═══════════════════════════════════════ -->
-        <section id="caracteristicas" class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Gameplay</span>
-                    <h2 class="section-title">Características</h2>
-                    <p class="section-desc">Todo lo que hace única esta experiencia. Descubre las mecánicas y elementos que definen el juego.</p>
+        <section class="section-pad" id="historia" aria-labelledby="story-title">
+            <div class="wrap story-inner">
+                <figure class="polaroid">
+                    <img src="assets/images/retrato-luke.webp" width="800" height="800" loading="lazy" decoding="async"
+                        alt="Retrato ilustrado de Luke, con orejas largas y pelaje tricolor.">
+                    <figcaption>Experto en travesuras</figcaption>
+                </figure>
+                <div class="story-copy">
+                    <p class="eyebrow">La historia de Luke</p>
+                    <h2 id="story-title">El plan era<br>comer <em>pastel.</em></h2>
+                    <p>Mike preparó una búsqueda del tesoro para Luke, pero alguien se llevó parte del botín. Recorre el barrio con él, recupera sus recuerdos y vuelve a casa para la fiesta.</p>
+                    <a class="text-link" href="#caracteristicas">Así se juega</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="gameplay section-pad" id="caracteristicas" aria-labelledby="gameplay-title">
+            <div class="wrap">
+                <div class="section-intro">
+                    <p class="eyebrow">Cómo se juega</p>
+                    <h2 id="gameplay-title">Ponte en <em>sus patas.</em></h2>
                 </div>
 
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">◈</div>
-                        <h3>Temática</h3>
-                        <p>Es un juego de exploración estilo realista el cual pretende provocar un sentido de calidez.</p>
+                <div class="gameplay-grid">
+                    <article class="mechanic">
+                        <i class="fa-solid fa-paw mechanic-icon" aria-hidden="true"></i>
+                        <h3>Nariz al suelo</h3>
+                        <p>Explora en primera o tercera persona y sigue el rastro en modo sabueso.</p>
+                    </article>
+                    <article class="mechanic">
+                        <div class="mechanic-picture">
+                            <img src="assets/images/recuerdos.webp" width="320" height="259" loading="lazy" decoding="async"
+                                alt="">
+                        </div>
+                        <h3>Recupera recuerdos</h3>
+                        <p>Resuelve acertijos y recupera las fotos y juguetes perdidos.</p>
+                    </article>
+                    <article class="mechanic">
+                        <i class="fa-solid fa-shoe-prints mechanic-icon" aria-hidden="true"></i>
+                        <h3>Suavecito, Luke</h3>
+                        <p>Pasa de puntitas o plántale cara a los perros del barrio.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-pad" id="mapa" aria-labelledby="map-title">
+            <div class="wrap">
+                <div class="section-intro">
+                    <p class="eyebrow">El barrio de Luke</p>
+                    <h2 id="map-title">¿Por dónde <em>empezamos?</em></h2>
+                </div>
+
+                <div class="map-layout" data-map>
+                    <div class="map-paper">
+                        <img src="assets/images/mapa.png" width="1652" height="977" loading="lazy" decoding="async"
+                            alt="Mapa dibujado del barrio con la casa al noreste, el parque al noroeste y calles en el centro.">
+                        <div class="map-pins" hidden>
+                            <button class="map-pin map-pin--home" type="button" aria-pressed="true" aria-controls="zone-home">Casa</button>
+                            <button class="map-pin map-pin--park" type="button" aria-pressed="false" aria-controls="zone-park">Parque</button>
+                            <button class="map-pin map-pin--streets" type="button" aria-pressed="false" aria-controls="zone-streets">Calles</button>
+                        </div>
                     </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">◉</div>
-                        <h3>Personaje principal</h3>
-                        <p>Es un lindo, inteligente y energético perrito Beagle decidido a cumplir su objetivo. </p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">◆</div>
-                        <h3>Mecánicas</h3>
-                        <p>Movimiento en primera y tercera persona, además de cambios de cámara. </p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">◎</div>
-                        <h3>Mecánicas de juego</h3>
-                        <p>Se puede explorar libremente por el lugar e interactuar con objetos.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">▣</div>
-                        <h3>Jugabilidad</h3>
-                        <p>Se deben obtener coleccionables, además de resolver puzzles para avanzar de zona.</p>
-                    </div>
-                    <div class="feature-card">
-                        <div class="feature-icon">⬡</div>
-                        <h3>Propósito</h3>
-                        <p>For My Pawty trata de llegar a un nivel más emocional por medio de su narrativa.</p>
+                    <div class="map-places">
+                        <article class="zone" id="zone-home">
+                            <img src="assets/images/casa.jpg" width="1194" height="672" loading="lazy" decoding="async" alt="Patio de la casa de Mike.">
+                            <div><h3>La casa de Mike</h3><p>Aquí empezó la fiesta. Luke tiene un buen motivo para volver.</p></div>
+                        </article>
+                        <article class="zone" id="zone-park">
+                            <img src="assets/images/parque-sin-guias.webp" width="1279" height="720" loading="lazy" decoding="async" alt="Parque del barrio con árboles y edificios al fondo.">
+                            <div><h3>El parque</h3><p>Un paseo entre árboles toma otro rumbo cuando hay algo que encontrar.</p></div>
+                        </article>
+                        <article class="zone" id="zone-streets">
+                            <img src="assets/images/vecindario-sin-guias.webp" width="1279" height="720" loading="lazy" decoding="async" alt="Calle del vecindario con casas y montañas al fondo.">
+                            <div><h3>El vecindario</h3><p>Entre casas, esquinas y banquetas, Luke sigue la pista de sus recuerdos.</p></div>
+                        </article>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ═══════════════════════════════════════
-             SECCIÓN 4: MAPA / MUNDO
-        ═══════════════════════════════════════ -->
-        <section id="mapa" class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Exploración</span>
-                    <h2 class="section-title">El Mundo</h2>
-                    <p class="section-desc">Conoce las zonas que Luke recorrerá en su aventura por la ciudad.</p>
+        <section class="gallery section-pad" id="galeria" aria-labelledby="gallery-title">
+            <div class="wrap">
+                <div class="section-intro">
+                    <h2 id="gallery-title">El álbum <em>de Luke.</em></h2>
                 </div>
 
-                <div class="mapa-grid">
-                    <div class="mapa-visual">
-                        <div class="placeholder-box tall">
-                            <img src="assets/images/map.png" alt="Mapa" width="450">
-                        </div>
-                    </div>
-                    <div class="mapa-zonas">
-                        <div class="zona-card">
-                            <div class="zona-num">01</div>
-                            <div class="zona-info">
-                                <h4>El Parque</h4>
-                                <p>El punto de partida de Luke. Un gran parque lleno de pistas, olores y personajes curiosos.</p>
-                            </div>
-                        </div>
-                        <div class="zona-card">
-                            <div class="zona-num">02</div>
-                            <div class="zona-info">
-                                <h4>El Vecindario</h4>
-                                <p>Las calles y casas del barrio donde Luke conoce nuevos aliados y se topa con obstáculos inesperados.</p>
-                            </div>
-                        </div>
-                        <div class="zona-card">
-                            <div class="zona-num">03</div>
-                            <div class="zona-info">
-                                <h4>El Centro</h4>
-                                <p>La zona más animada de la ciudad, repleta de tiendas, ruidos y secretos por descubrir.</p>
-                            </div>
-                        </div>
-                        <div class="zona-card">
-                            <div class="zona-num">04</div>
-                            <div class="zona-info">
-                                <h4>Más por revelar...</h4>
-                                <p>Otras zonas permanecen ocultas hasta el lanzamiento del juego.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════
-             SECCIÓN 5: GALERÍA
-        ═══════════════════════════════════════ -->
-        <section id="galeria" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Media</span>
-                    <h2 class="section-title">Galería</h2>
-                    <p class="section-desc">Videos, capturas y arte del juego.</p>
+                <div class="gallery-tabs" data-gallery-tabs aria-label="Categorías del álbum" hidden>
+                    <button id="tab-capturas" type="button" aria-controls="album-capturas">Capturas</button>
+                    <button id="tab-arte" type="button" aria-controls="album-arte">Arte</button>
+                    <button id="tab-videos" type="button" aria-controls="album-videos">Videos</button>
                 </div>
 
-                <div class="gallery-tabs">
-                    <button class="tab-btn" data-tab="screenshots">Capturas</button>
-                    <button class="tab-btn active" data-tab="arte">Arte</button>
-                    <button class="tab-btn" data-tab="videos">Videos</button>
+                <div class="album" id="album-capturas" aria-labelledby="tab-capturas">
+                    <div class="album-grid">
+                        <a class="media-card" href="assets/images/Luke_unreal.jpg" data-media="image" data-title="Luke y su pelota"><img src="assets/images/Luke_unreal.jpg" width="1600" height="899" loading="lazy" decoding="async" alt=""><span>Luke y su pelota</span></a>
+                        <a class="media-card" href="assets/images/parque-sin-guias.webp" data-media="image" data-title="De paseo por el parque"><img src="assets/images/parque-sin-guias.webp" width="1279" height="720" loading="lazy" decoding="async" alt=""><span>De paseo por el parque</span></a>
+                        <a class="media-card" href="assets/images/rio-del-barrio-sin-guias.webp" data-media="image" data-title="El río del barrio"><img src="assets/images/rio-del-barrio-sin-guias.webp" width="1279" height="720" loading="lazy" decoding="async" alt=""><span>El río del barrio</span></a>
+                    </div>
+                    <details class="album-more">
+                        <summary>Más capturas</summary>
+                        <div class="album-grid">
+                            <a class="media-card" href="assets/images/vecindario-sin-guias.webp" data-media="image" data-title="Entre casas y montañas"><img src="assets/images/vecindario-sin-guias.webp" width="1279" height="720" loading="lazy" decoding="async" alt=""><span>Entre casas y montañas</span></a>
+                            <a class="media-card" href="assets/images/avenida-sin-guias.webp" data-media="image" data-title="La avenida"><img src="assets/images/avenida-sin-guias.webp" width="1279" height="720" loading="lazy" decoding="async" alt=""><span>La avenida</span></a>
+                            <a class="media-card" href="assets/images/casa.jpg" data-media="image" data-title="El patio de Mike"><img src="assets/images/casa.jpg" width="1194" height="672" loading="lazy" decoding="async" alt=""><span>El patio de Mike</span></a>
+                            <a class="media-card" href="assets/images/interior1.jpg" data-media="image" data-title="Dentro de casa"><img src="assets/images/interior1.jpg" width="1194" height="672" loading="lazy" decoding="async" alt=""><span>Dentro de casa</span></a>
+                            <a class="media-card" href="assets/images/interior2.jpg" data-media="image" data-title="Luces de la sala"><img src="assets/images/interior2.jpg" width="1194" height="672" loading="lazy" decoding="async" alt=""><span>Luces de la sala</span></a>
+                            <a class="media-card" href="assets/images/interior3.jpg" data-media="image" data-title="A la altura de Luke"><img src="assets/images/interior3.jpg" width="1194" height="672" loading="lazy" decoding="async" alt=""><span>A la altura de Luke</span></a>
+                            <a class="media-card" href="assets/images/exterior3_tarde.jpg" data-media="image" data-title="El sendero al atardecer"><img src="assets/images/exterior3_tarde.jpg" width="1600" height="899" loading="lazy" decoding="async" alt=""><span>El sendero al atardecer</span></a>
+                            <a class="media-card" href="assets/images/exterior2_noche.jpg" data-media="image" data-title="Camino bajo la luna"><img src="assets/images/exterior2_noche.jpg" width="1600" height="899" loading="lazy" decoding="async" alt=""><span>Camino bajo la luna</span></a>
+                            <a class="media-card" href="assets/images/exterior1_noche.jpg" data-media="image" data-title="El parque de noche"><img src="assets/images/exterior1_noche.jpg" width="1600" height="899" loading="lazy" decoding="async" alt=""><span>El parque de noche</span></a>
+                            <a class="media-card" href="assets/images/exterior4_noche.jpg" data-media="image" data-title="Luces de la ciudad"><img src="assets/images/exterior4_noche.jpg" width="1600" height="899" loading="lazy" decoding="async" alt=""><span>Luces de la ciudad</span></a>
+                        </div>
+                    </details>
                 </div>
 
-                <!-- Capturas (vacío por ahora) -->
-                <div class="gallery-grid" id="gallery-screenshots" style="display:none;">
-                    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/Luke_unreal.jpg" alt="Luke menu unreal" width="300"></div>
+                <div class="album album--art" id="album-arte" aria-labelledby="tab-arte">
+                    <div class="album-grid">
+                        <a class="media-card" href="assets/images/FINAL.png" data-media="image" data-title="Retrato de Luke"><img src="assets/images/retrato-luke.webp" width="800" height="800" loading="lazy" decoding="async" alt=""><span>Retrato de Luke</span></a>
+                        <a class="media-card" href="assets/images/FMP_carga.png" data-media="image" data-title="Pantalla de carga"><img src="assets/images/FMP_carga.png" width="1920" height="1080" loading="lazy" decoding="async" alt=""><span>Pantalla de carga</span></a>
+                        <a class="media-card" href="assets/images/Luke_beagle.png" data-media="image" data-title="Diseño del personaje"><img src="assets/images/Luke_beagle.png" width="1080" height="1080" loading="lazy" decoding="async" alt=""><span>Diseño del personaje</span></a>
                     </div>
-		    <div class="gallery-item large">
-                        <div class="placeholder-box"><img src="assets/images/casa.jpg" alt="casa" width="500"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/interior1.jpg" alt="interior1" width="300"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/interior2.jpg" alt="interior2" width="300"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/interior3.jpg" alt="interior3" width="300"></div>
-                    </div>
-		    <div class="gallery-item large">
-                        <div class="placeholder-box"><img src="assets/images/exterior1_noche.jpg" alt="exterior1" width="500"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/exterior2_noche.jpg" alt="exterior2" width="300"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/exterior4_noche.jpg" alt="exterior4" width="300"></div>
-                    </div>
-		    <div class="gallery-item large">
-                        <div class="placeholder-box"><img src="assets/images/exterior3_tarde.jpg" alt="exterior3" width="500"></div>
-                    </div>
-
-
-
-
-
+                    <details class="album-more">
+                        <summary>Más ilustraciones</summary>
+                        <div class="album-grid">
+                            <a class="media-card" href="assets/images/activo.png" data-media="image" data-title="Luke inquieto"><img src="assets/images/activo.png" width="1080" height="1080" loading="lazy" decoding="async" alt=""><span>Luke inquieto</span></a>
+                            <a class="media-card" href="assets/images/dormilon.png" data-media="image" data-title="Luke dormilón"><img src="assets/images/dormilon.png" width="1080" height="1080" loading="lazy" decoding="async" alt=""><span>Luke dormilón</span></a>
+                            <a class="media-card" href="assets/images/estiloso.png" data-media="image" data-title="Luke con estilo"><img src="assets/images/estiloso.png" width="1080" height="1080" loading="lazy" decoding="async" alt=""><span>Luke con estilo</span></a>
+                            <a class="media-card" href="assets/images/Luke_estudioso.png" data-media="image" data-title="Luke estudioso"><img src="assets/images/Luke_estudioso.png" width="1080" height="1080" loading="lazy" decoding="async" alt=""><span>Luke estudioso</span></a>
+                            <a class="media-card" href="assets/images/pawse.png" data-media="image" data-title="Diseño del menú de pausa"><img src="assets/images/pawse.png" width="1920" height="1080" loading="lazy" decoding="async" alt=""><span>Diseño del menú de pausa</span></a>
+                        </div>
+                    </details>
                 </div>
 
-                <!-- Arte -->
-                <div class="gallery-grid" id="gallery-arte">
-                    <div class="gallery-item large">
-                        <div class="placeholder-box"><img src="assets/images/FMP_carga.png" alt="Pantalla concepto" width="450"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/FINAL.png" alt="Luke Beagle ultimo" width="300"></div>
-                    </div>
-
-                    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/Luke_beagle.png" alt="Luke Beagle" width="300"></div>
-                    </div>
-                    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/activo.png" alt="Luke Activo" width="300"></div>
-                    </div>
-                    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/pawse.png" alt="diseño_pausa" width="500"></div>
-                    </div>
-                    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/Luke_estudioso.png" alt="Luke Estudioso" width="300"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/estiloso.png" alt="Luke Estiloso" width="300"></div>
-                    </div>
-		    <div class="gallery-item">
-                        <div class="placeholder-box"><img src="assets/images/dormilon.png" alt="Luke dormilon" width="300"></div>
-                    </div>
-
-
-                </div>
-
-                <!-- Videos (vacío por ahora) -->
-                <div class="gallery-grid" id="gallery-videos" style="display:none;">
-                    <div class="gallery-empty"><video controls width="300"><source src="assets/videos/Luke_fuerte.mp4" type="video/mp4"> </video></div>
-                <div class="gallery-grid" id="gallery-videos" style="display:none;">
-                    <div class="gallery-empty"><video controls width="300"><source src="assets/videos/kff.mp4" type="video/mp4"> </video></div>
-                </div>
-                <div class="gallery-grid" id="gallery-videos" style="display:none;">
-                    <div class="gallery-empty"><video controls width="300"><source src="assets/videos/pov.mp4" type="video/mp4"> </video></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════
-             SECCIÓN 6: CONTACTO
-        ═══════════════════════════════════════ -->
-        <section id="contacto" class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Contacto</span>
-                    <h2 class="section-title">Contáctanos</h2>
-                    <p class="section-desc">¿Tienes preguntas, sugerencias o solo quieres saludar? Escríbenos, estamos aquí.</p>
-                </div>
-
-                <div class="contacto-grid">
-                    <form class="contacto-form" id="contact-form">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="nombre">Nombre</label>
-                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Correo</label>
-                                <input type="email" id="email" name="email" placeholder="tu@correo.com">
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="asunto">Asunto</label>
-                            <input type="text" id="asunto" name="asunto" placeholder="Sobre qué quieres hablar">
-                        </div>
-                        <div class="form-group">
-                            <label for="mensaje">Mensaje</label>
-                            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje</button>
-                    </form>
-
-                    <div class="contacto-info">
-                        <div class="info-block">
-                            <h4>Síguenos</h4>
-                            <ul class="social-links">
-                                <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> Twitter / X</a></li>
-                                <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i> Discord</a></li>
-                                <li><a href="https://www.instagram.com/formypawty/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
-                                <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> YouTube</a></li>
-                                <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok</a></li>
-                            </ul>
-                        </div>
-                        <div class="info-block">
-                            <h4>Correo</h4>
-                            <p class="info-text">formypawty@gmail.com</p>
-                        </div>
-                        <div class="info-block">
-                            <h4>Prensa</h4>
-                            <p class="info-text">cositasde3am@juego.com</p>
-                        </div>
-                        <div class="newsletter-box">
-                            <h4>Newsletter</h4>
-                            <p>Suscríbete y recibe novedades antes que nadie.</p>
-                            <div class="newsletter-form">
-                                <input type="email" placeholder="tu@correo.com">
-                                <button class="btn btn-primary">OK</button>
-                            </div>
-                        </div>
+                <div class="album album--videos" id="album-videos" aria-labelledby="tab-videos">
+                    <div class="album-grid">
+                        <a class="media-card media-card--video" href="assets/videos/Luke_fuerte.mp4" data-media="video" data-title="Luke en acción"><img src="assets/images/clip-luke.webp" width="360" height="360" loading="lazy" decoding="async" alt=""><i class="fa-solid fa-play" aria-hidden="true"></i><span>Luke en acción</span></a>
+                        <a class="media-card media-card--video" href="assets/videos/kff.mp4" data-media="video" data-title="Boceto animado de Luke"><img src="assets/images/clip-boceto.webp" width="360" height="360" loading="lazy" decoding="async" alt=""><i class="fa-solid fa-play" aria-hidden="true"></i><span>Boceto animado de Luke</span></a>
+                        <a class="media-card media-card--video" href="assets/videos/pov.mp4" data-media="video" data-title="Luke de cerca"><img src="assets/images/clip-pov.webp" width="360" height="360" loading="lazy" decoding="async" alt=""><i class="fa-solid fa-play" aria-hidden="true"></i><span>Luke de cerca</span></a>
                     </div>
                 </div>
             </div>
         </section>
 
+        <section class="contact section-pad" id="contacto" aria-labelledby="contact-title">
+            <div class="wrap contact-inner">
+                <img class="contact-mark" src="assets/images/luke-ui.webp" width="175" height="107" loading="lazy" decoding="async" alt="">
+                <h2 id="contact-title">Sigue el rastro.</h2>
+                <div class="contact-actions">
+                    <a class="button button--dark" href="https://www.instagram.com/formypawty/">@formypawty</a>
+                    <a class="button button--outline" href="mailto:formypawty@gmail.com">Escríbenos</a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- ═══════════════════════════════════════
-         FOOTER
-    ═══════════════════════════════════════ -->
-    <footer class="footer">
-        <div class="container footer-inner">
-            <div class="footer-top">
-                <a href="#inicio" class="footer-logo">FM<span>Pawty</span></a>
-                <ul class="footer-nav">
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#historia">Historia</a></li>
-                    <li><a href="#caracteristicas">Características</a></li>
-                    <li><a href="#mapa">Mapa</a></li>
-                    <li><a href="#galeria">Galería</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                </ul>
-                <ul class="footer-social">
-                    <li><a href="#" aria-label="Twitter" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i></a></li>
-                    <li><a href="#" aria-label="Discord" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i></a></li>
-                    <li><a href="https://www.instagram.com/formypawty/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a></li>
-                    <li><a href="#" aria-label="YouTube" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a></li>
-                    <li><a href="#" aria-label="TikTok" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a></li>
-                </ul>
-            </div>
-            <div class="footer-bottom">
-                <p class="footer-copy">&copy; 2026 For My Pawty. Todos los derechos reservados.</p>
-                <div class="footer-legal">
-                    <a href="#">Política de Privacidad</a>
-                    <a href="#">Términos de Uso</a>
-                </div>
-            </div>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <a class="wordmark official" href="#inicio" aria-label="For My Pawty, inicio"><img src="assets/images/logo-blanco.webp" alt=""></a>
+            <p>© 2026 For My Pawty</p>
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script src="js/emailjs.config.js"></script>
-    <script src="js/main.js"></script>
+    <dialog class="media-dialog" aria-labelledby="media-title">
+        <div class="media-header">
+            <h2 id="media-title"></h2>
+            <form method="dialog"><button class="media-close" aria-label="Cerrar visor" autofocus><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></form>
+        </div>
+        <div class="media-content"></div>
+    </dialog>
 </body>
-
 </html>
